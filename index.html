@@ -17,6 +17,10 @@ body{background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,
 .date{font-size:13px;opacity:.6;letter-spacing:.02em}
 .hero h1{margin:6px 0 4px;font-size:26px;font-weight:700;letter-spacing:-.02em}
 .hero p{margin:0;opacity:.75;font-size:14px}
+.acts{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.btn{font-family:inherit;font-size:14px;font-weight:600;border-radius:999px;padding:9px 16px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;text-decoration:none;cursor:pointer}
+.btn.pri{background:#fff;color:#15171c;border-color:#fff}
+.hint{font-size:12px;opacity:.55;margin-top:8px}
 .wrap{max-width:1120px;margin:-48px auto 0;padding:0 16px 48px}
 .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
 .kpi{background:var(--card);border-radius:18px;padding:16px;box-shadow:0 6px 20px rgba(20,20,30,.06)}
@@ -116,6 +120,11 @@ footer{margin-top:28px;font-size:12px;color:var(--sub);text-align:center}
  <div class="date" id="upd"></div>
  <h1>오늘의 업무</h1>
  <p id="headline"></p>
+ <div class="acts">
+  <a class="btn pri" href="https://github.com/yooooon714/hn-board-2898d14b/issues/new?title=%EC%A7%80%EA%B8%88%20%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8&body=%EB%8C%80%EC%8B%9C%EB%B3%B4%EB%93%9C%20%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8%20%EC%9A%94%EC%B2%AD" target="_blank" rel="noopener">⚡ 지금 업데이트</a>
+  <button class="btn" onclick="location.reload()">↻ 새로고침</button>
+ </div>
+ <div class="hint">⚡를 누르고 GitHub에서 초록 <b>Create</b> 버튼 → 2~3분 뒤 ↻</div>
 </div></div>
 
 <div class="wrap">
@@ -125,7 +134,7 @@ footer{margin-top:28px;font-size:12px;color:var(--sub);text-align:center}
  <div class="grid" id="grid"></div>
  <h2 class="sec">텔레그램 봇</h2>
  <div class="bots" id="bots"></div>
- <footer>10~16시는 30분마다, 그 밖(8~10시, 16~23시)은 매시간 새로 고쳐요</footer>
+ <footer>매일 아침 9시에 자동으로, 그 밖엔 ⚡ 지금 업데이트를 누를 때 새로 고쳐요</footer>
 </div>
 
 <script>
