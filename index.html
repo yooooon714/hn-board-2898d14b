@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#15171c">
+<title>오늘의 업무 · 하니</title>
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--bg:#f3f1ec;--card:#fffdf9;--ink:#1a1b1f;--sub:#7a7770;--line:#ebe7df;
+--you:#e5484d;--youbg:#fdeceb;--run:#2b9a66;--runbg:#e3f4ea;--wait:#c27c0e;--waitbg:#fbf0dc;--done:#5b6b8c;--donebg:#eceff5}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:15px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.hero{background:linear-gradient(135deg,#15171c 0%,#2a2d36 100%);color:#fff;padding:28px 20px 70px}
+.hero .in{max-width:1120px;margin:0 auto}
+.date{font-size:13px;opacity:.6;letter-spacing:.02em}
+.hero h1{margin:6px 0 4px;font-size:26px;font-weight:700;letter-spacing:-.02em}
+.hero p{margin:0;opacity:.75;font-size:14px}
+.wrap{max-width:1120px;margin:-48px auto 0;padding:0 16px 48px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.kpi{background:var(--card);border-radius:18px;padding:16px;box-shadow:0 6px 20px rgba(20,20,30,.06)}
+.kpi .n{font-size:30px;font-weight:800;line-height:1;letter-spacing:-.03em}
+.kpi .l{font-size:12px;color:var(--sub);margin-top:6px}
+.kpi.you .n{color:var(--you)}.kpi.run .n{color:var(--run)}.kpi.wait .n{color:var(--wait)}.kpi.done .n{color:var(--done)}
+.focus{margin-top:14px;background:var(--card);border-radius:18px;padding:18px 20px;box-shadow:0 6px 20px rgba(20,20,30,.06);position:relative;overflow:hidden}
+.focus:before{content:"";position:absolute;left:0;top:0;bottom:0;width:6px;background:var(--you)}
+.focus h2{margin:0 0 10px;font-size:16px}
+.focus ol{margin:0;padding-left:22px}.focus li{margin:6px 0}
+.filters{display:flex;gap:8px;margin:22px 0 12px;overflow-x:auto;padding-bottom:2px}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;font-size:13px;cursor:pointer;color:var(--ink);font-family:inherit}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:14px}
+.card{background:var(--card);border-radius:18px;padding:18px 18px 10px;box-shadow:0 6px 20px rgba(20,20,30,.06);border-top:5px solid var(--c)}
+.card h3{margin:0;font-size:18px;display:flex;align-items:center;gap:8px;letter-spacing:-.01em}
+.card h3 .em{font-size:20px}
+.badge{margin-left:auto;font-size:12px;font-weight:700;color:var(--you);background:var(--youbg);border-radius:999px;padding:2px 10px}
+.badge.zero{color:var(--run);background:var(--runbg)}
+.pc{font-size:12px;color:var(--sub);margin:4px 0 10px}
+.it{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line)}
+.tag{flex:none;font-size:11px;font-weight:700;border-radius:7px;padding:2px 8px;margin-top:2px;min-width:40px;text-align:center}
+.t-you{color:var(--you);background:var(--youbg)}.t-run{color:var(--run);background:var(--runbg)}
+.t-wait{color:var(--wait);background:var(--waitbg)}.t-done{color:var(--done);background:var(--donebg)}
+.it .tx{font-size:14px}
+.it .sm{display:block;font-size:12px;color:var(--sub)}
+.hide{display:none}
+h2.sec{font-size:15px;margin:28px 0 10px}
+.bots{display:flex;flex-wrap:wrap;gap:8px}
+.bot{background:var(--card);border-radius:12px;padding:8px 12px;font-size:13px;box-shadow:0 3px 10px rgba(20,20,30,.05)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.on{background:var(--run)}.off{background:var(--you)}
+footer{margin-top:28px;font-size:12px;color:var(--sub);text-align:center}
+@media(max-width:640px){.kpis{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.hero h1{font-size:22px}}
+</style></head><body>
+
+<!-- 하니가 매일 아래 DATA만 바꾼다 -->
+<script id="data" type="application/json">
+{
+ "updated": "2026-12-17 (목) 11:40",
+ "headline": "사장님 차례가 11개 있어요. 텔레그램 봇부터 켜 주세요.",
+ "focus": [
+  "텔레그램 봇 5개가 꺼져 있어요(아침 재부팅). 켜야 시안·영상이 폰으로 와요.",
+  "또고수 오늘 영상 2개(서랍도마 14:17, 접는선반 22:17)는 완성되면 승인이 필요해요.",
+  "브랜드 커넥트 가입: 노트북이 또삼이 블로그로 준비 중, 약관 동의 화면에서 사장님 차례."
+ ],
+ "projects": [
+  {"name":"루마레","em":"🛁","color":"#6b7a8f","pc":"메인컴 · 스마트스토어 · 카페24 · 인스타·블로그 · 영상","items":[
+   ["you","보류 상품 2개 가격 확정","써클 수건걸이 · 앨로이 휴지걸이"],
+   ["you","스마트스토어 상품명 틀, 나머지에도 적용할지",""],
+   ["you","공통 상세 이미지 시안 나머지 4개 만들지",""],
+   ["you","블로그 1홀 글 폰에서 발행","임시저장 있음"],
+   ["you","카페24 약관·개인정보·쇼핑몰정보 저장",""],
+   ["run","스마트스토어 상품 정보 입력 중",""],
+   ["wait","스마트로 PG 카드사 심사","1~5일, 결과 메일"],
+   ["wait","통신판매업 정보변경 심사","12/21 다시 확인"],
+   ["done","스마트로 전자계약 제출",""]]},
+  {"name":"샤홍슈 · 또고수","em":"🛒","color":"#d9a400","pc":"메인컴 · 물건 찾기 → 영상 → 스레드·인스타 게시","items":[
+   ["you","오늘 영상 2개 완성되면 승인","서랍도마 · 접는선반"],
+   ["you","인스타 싱크대 선반 릴스도 내릴지",""],
+   ["run","감자장갑 v2, 밀봉기 v5 편집 중",""],
+   ["wait","18:47 인스타 이불 세탁망","승인됨"],
+   ["done","10:47 다이소 손톱깎이 글",""],
+   ["done","어제 스레드 5 · 인스타 2","협탁, 감자장갑"]]},
+  {"name":"고양꼬치","em":"🍢","color":"#8b1e2d","pc":"메인컴 · 홈페이지 · 블로거 시딩 · 디자인 · 양미녀 블로그","items":[
+   ["you","쿠폰 인쇄 시안 올라왔는지 확인","코코상품권"],
+   ["wait","블로거 15팀 답장","1/4 재연락 알림"],
+   ["done","홈페이지 팝업, 함평점 정보 수정",""],
+   ["done","시딩 인원 표기 통일",""]]},
+  {"name":"또삼이","em":"🍜","color":"#e07a3f","pc":"노트북 · 맛집·정책 블로그 · 또나감·또나옴 인스타 · 아동복","items":[
+   ["you","맛집 블로그 하루 몇 개 올릴지",""],
+   ["you","아동복 창 인스타 로그인",""],
+   ["you","블로그 클립용 새 가게 영상",""],
+   ["run","브랜드 커넥트 가입 준비","또삼이 블로그로"],
+   ["run","매일: 정책 블로그 10시 · 인스타 12시·20시","사장님 OK 뒤 게시"],
+   ["wait","놀이실·감염병 고정 댓글 교체 중",""],
+   ["done","감염병 정책 글 발행",""],
+   ["done","또나감 캐러셀 다시 올림",""]]},
+  {"name":"더뷰티","em":"🌿","color":"#7a9a6b","pc":"메인컴 · 인스타 · 스마트스토어","items":[
+   ["wait","상떼데이 행사가 42개","12/28 정상가로 되돌림"],
+   ["done","상떼데이 오프닝 릴스 멘트",""]]},
+  {"name":"공통 · 수익화","em":"💡","color":"#5b6b8c","pc":"하니","items":[
+   ["you","텔레그램 봇 다시 켜기",""],
+   ["run","쌀먹거리 매일 09:10","오늘 10건"],
+   ["run","업무 대시보드 사이트","GitHub 연결 중"],
+   ["wait","회사 클로드 연결","대표님 플랜 결정"]]}
+ ],
+ "bots": [["고양꼬치",false],["루마레",false],["더뷰티",false],["샤홍슈1",false],["노트북 또삼이",false]]
+}
+</script>
+
+<div class="hero"><div class="in">
+ <div class="date" id="upd"></div>
+ <h1>오늘의 업무</h1>
+ <p id="headline"></p>
+</div></div>
+
+<div class="wrap">
+ <div class="kpis" id="kpis"></div>
+ <div class="focus"><h2>오늘 먼저 볼 것</h2><ol id="focus"></ol></div>
+ <div class="filters" id="filters"></div>
+ <div class="grid" id="grid"></div>
+ <h2 class="sec">텔레그램 봇</h2>
+ <div class="bots" id="bots"></div>
+ <footer>하니가 매일 9시 · 13시 · 18시 · 21시에 새로 고쳐요</footer>
+</div>
+
+<script>
+const D=JSON.parse(document.getElementById('data').textContent);
+const L={you:'사장님',run:'진행',wait:'대기',done:'완료'};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+document.getElementById('upd').textContent='마지막 업데이트 · '+D.updated;
+document.getElementById('headline').textContent=D.headline;
+const cnt={you:0,run:0,wait:0,done:0};
+D.projects.forEach(p=>p.items.forEach(i=>cnt[i[0]]++));
+document.getElementById('kpis').innerHTML=[['you','사장님 차례'],['run','진행 중'],['wait','기다리는 중'],['done','최근 끝낸 일']]
+ .map(([k,l])=>`<div class="kpi ${k}"><div class="n">${cnt[k]}</div><div class="l">${l}</div></div>`).join('');
+document.getElementById('focus').innerHTML=D.focus.map(f=>`<li>${esc(f)}</li>`).join('');
+document.getElementById('grid').innerHTML=D.projects.map(p=>{
+ const y=p.items.filter(i=>i[0]=='you').length;
+ return `<div class="card" style="--c:${p.color}"><h3><span class="em">${p.em}</span>${esc(p.name)}<span class="badge ${y?'':'zero'}">${y?'사장님 '+y:'할 것 없음'}</span></h3><div class="pc">${esc(p.pc)}</div>`+
+ p.items.map(i=>`<div class="it" data-k="${i[0]}"><span class="tag t-${i[0]}">${L[i[0]]}</span><span class="tx">${esc(i[1])}${i[2]?`<span class="sm">${esc(i[2])}</span>`:''}</span></div>`).join('')+'</div>';
+}).join('');
+const F=[['all','전체'],['you','사장님 차례'],['run','진행'],['wait','대기'],['done','완료']];
+const fe=document.getElementById('filters');
+fe.innerHTML=F.map(([k,l],n)=>`<button class="chip ${n?'':'on'}" data-f="${k}">${l}</button>`).join('');
+fe.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;
+ fe.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));
+ const f=b.dataset.f;
+ document.querySelectorAll('.it').forEach(r=>r.classList.toggle('hide',f!='all'&&r.dataset.k!=f));
+ document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hide',f!='all'&&!c.querySelector('.it:not(.hide)')));};
+document.getElementById('bots').innerHTML=D.bots.map(([n,o])=>`<div class="bot"><span class="dot ${o?'on':'off'}"></span>${esc(n)} ${o?'켜짐':'꺼짐'}</div>`).join('');
+</script>
+</body></html>
