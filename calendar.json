@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 (토) 09:10",
+ "updated": "2026-12-21 (월) 10:55",
  "channels": {
   "ddo-th": {
    "name": "또고수 스레드",
@@ -612,6 +612,29 @@
   },
   {
    "date": "2026-12-19",
+   "time": "12:20",
+   "ch": [
+    "ddo-yt"
+   ],
+   "title": "유튜브·틱톡 20번",
+   "status": "posted",
+   "thumb": "thumbs/ddo-20.jpg",
+   "note": "07:30 칸 밀림"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "12:30",
+   "ch": [
+    "ddo-th",
+    "ddo-ig",
+    "ddo-yt"
+   ],
+   "title": "계란 분리기 (22번)",
+   "status": "posted",
+   "thumb": "thumbs/ddo-22.jpg"
+  },
+  {
+   "date": "2026-12-19",
    "time": "17:00",
    "ch": [
     "ddo-th"
@@ -619,50 +642,51 @@
    "title": "일상글 · 다이소몰 결산",
    "status": "approved",
    "thumb": "",
-   "note": "스레드 예약됨"
+   "note": "스레드 예약, 컴퓨터 꺼진 사이 · 확인 필요"
   },
   {
    "date": "2026-12-19",
+   "time": "18:00",
    "ch": [
+    "ddo-th",
+    "ddo-ig",
     "ddo-yt"
    ],
-   "title": "유튜브·틱톡 20번",
-   "status": "approved",
-   "thumb": "thumbs/ddo-20.jpg",
-   "note": "오늘 첫 칸"
-  },
-  {
-   "date": "2026-12-19",
-   "ch": [
-    "ddo-th",
-    "ddo-ig"
-   ],
    "title": "거품 분무기 (23번)",
-   "status": "review",
+   "status": "missed",
    "thumb": "thumbs/ddo-23.jpg",
-   "note": "21시 묶음 승인 대기"
+   "note": "16:44 컴퓨터 꺼짐"
   },
   {
    "date": "2026-12-19",
+   "time": "20:30",
    "ch": [
     "ddo-th",
     "ddo-ig"
    ],
-   "title": "계란 분리기 (22번)",
-   "status": "making",
-   "thumb": "thumbs/ddo-22.jpg",
-   "note": "샤홍슈3 검수 중"
+   "title": "식기세척기 (21번)",
+   "status": "missed",
+   "thumb": "thumbs/ddo-21.jpg",
+   "note": "16:44 컴퓨터 꺼짐"
   },
   {
    "date": "2026-12-19",
    "ch": [
-    "ddo-th",
-    "ddo-ig"
+    "lumare"
    ],
-   "title": "볼펜·불독 장난감",
-   "status": "making",
+   "title": "네이버 클립 다시 올림",
+   "status": "posted",
+   "thumb": ""
+  },
+  {
+   "date": "2026-12-19",
+   "ch": [
+    "lumare"
+   ],
+   "title": "주방 수압 블로그",
+   "status": "review",
    "thumb": "",
-   "note": "24·25번 영상 만드는 중"
+   "note": "임시저장, 발행은 사장님"
   },
   {
    "date": "2026-12-19",
@@ -672,7 +696,109 @@
    "title": "상떼데이 연보라 릴스",
    "status": "review",
    "thumb": "thumbs/beauty-santte.jpg",
-   "note": "검수 통과, 21시 묶음 승인 대기"
+   "note": "v3 텔레그램으로 보냄, 사장님이 직접 올림"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "07:30",
+   "ch": [
+    "ddo-th",
+    "ddo-ig",
+    "ddo-yt"
+   ],
+   "title": "불독 장난감 (25번)",
+   "status": "missed",
+   "thumb": "thumbs/ddo-25.jpg",
+   "note": "컴퓨터 꺼짐, 승인 못 받음"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "09:00",
+   "ch": [
+    "ddo-th"
+   ],
+   "title": "일상글 · 다이소 퍼 가방",
+   "status": "missed",
+   "thumb": "",
+   "note": "컴퓨터 꺼짐, 승인 못 받음"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "10:00",
+   "ch": [
+    "nagam-ig"
+   ],
+   "title": "취득세 감면 카드 10장",
+   "status": "missed",
+   "thumb": "",
+   "note": "컴퓨터 꺼짐, 승인 못 받음"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "12:30",
+   "ch": [
+    "ddo-th",
+    "ddo-ig",
+    "ddo-yt"
+   ],
+   "title": "자석 볼펜 (24번)",
+   "status": "missed",
+   "thumb": "thumbs/ddo-24.jpg",
+   "note": "컴퓨터 꺼짐, 승인 못 받음"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "17:00",
+   "ch": [
+    "ddo-th"
+   ],
+   "title": "일상글 · 호텔 케이크",
+   "status": "missed",
+   "thumb": "",
+   "note": "컴퓨터 꺼짐, 승인 못 받음"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "18:00",
+   "ch": [
+    "lumare"
+   ],
+   "title": "무광 트렌드 릴스 v5",
+   "status": "missed",
+   "thumb": "thumbs/lumare-matte.jpg",
+   "note": "컴퓨터 꺼짐, 승인 못 받음"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "20:30",
+   "ch": [
+    "ddo-th",
+    "ddo-ig"
+   ],
+   "title": "사과깎이 (26번)",
+   "status": "missed",
+   "thumb": "thumbs/ddo-26.jpg",
+   "note": "컴퓨터 꺼짐, 승인 못 받음"
+  },
+  {
+   "date": "2026-12-20",
+   "ch": [
+    "ddo-yt"
+   ],
+   "title": "유튜브·틱톡 21번",
+   "status": "missed",
+   "thumb": "thumbs/ddo-21.jpg",
+   "note": "컴퓨터 꺼짐, 승인 못 받음"
+  },
+  {
+   "date": "2026-12-21",
+   "ch": [
+    "ymn-blog"
+   ],
+   "title": "압구정 회식장소",
+   "status": "review",
+   "thumb": "thumbs/ymn-15.jpg",
+   "note": "임시저장, 승인 대기"
   }
  ]
 }
