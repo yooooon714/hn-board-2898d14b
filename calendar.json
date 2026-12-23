@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 (화) 20:15",
+ "updated": "2026-12-23 (수) 10:55",
  "channels": {
   "ddo-th": {
    "name": "또고수 스레드",
@@ -830,9 +830,10 @@
     "ddo-ig"
    ],
    "title": "사과깎이 (26번)",
-   "status": "approved",
+   "status": "posted",
    "thumb": "thumbs/ddo-26.jpg",
-   "note": "12/20 밀린 것, 올리는 중"
+   "note": "12/20 밀린 것",
+   "time": "20:20"
   },
   {
    "date": "2026-12-22",
@@ -840,9 +841,52 @@
     "ddo-yt"
    ],
    "title": "유튜브·틱톡 21번",
-   "status": "approved",
+   "status": "posted",
    "thumb": "thumbs/ddo-21.jpg",
-   "note": "12/20 밀린 것"
+   "note": "12/20 밀린 것",
+   "time": "20:30"
+  },
+  {
+   "date": "2026-12-22",
+   "ch": [
+    "ymn-blog"
+   ],
+   "title": "위례 크리스마스",
+   "status": "posted",
+   "thumb": "thumbs/ymn-16.jpg"
+  },
+  {
+   "date": "2026-12-23",
+   "ch": [
+    "ddo-th",
+    "ddo-ig"
+   ],
+   "title": "고양이집 발난로 (27번)",
+   "status": "review",
+   "thumb": "thumbs/ddo-27.jpg",
+   "note": "묶음 승인 기다림"
+  },
+  {
+   "date": "2026-12-23",
+   "ch": [
+    "ddo-th",
+    "ddo-ig"
+   ],
+   "title": "모서리 지우개 (28번)",
+   "status": "review",
+   "thumb": "thumbs/ddo-28.jpg",
+   "note": "묶음 승인 기다림"
+  },
+  {
+   "date": "2026-12-23",
+   "ch": [
+    "ddo-th",
+    "ddo-ig"
+   ],
+   "title": "네스호 국자 (29번)",
+   "status": "review",
+   "thumb": "thumbs/ddo-29.jpg",
+   "note": "묶음 승인 기다림"
   }
  ]
 }
