@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 (수) 10:55",
+ "updated": "2026-12-29 (화) 09:07",
  "channels": {
   "ddo-th": {
    "name": "또고수 스레드",
@@ -587,7 +587,7 @@
    "title": "상떼데이 오프닝 릴스 9차",
    "status": "review",
    "thumb": "thumbs/beauty-santte.jpg",
-   "note": "이후 연보라판으로 바뀜"
+   "note": "파일 드림, 행사는 12/27 끝남"
   },
   {
    "date": "2026-12-18",
@@ -595,9 +595,9 @@
     "lumare"
    ],
    "title": "주방 물줄기 약할 때 볼 곳 3군데",
-   "status": "review",
+   "status": "making",
    "thumb": "",
-   "note": "v10 만듦(16:56), 확인 대기"
+   "note": "12/21 보류, 음성 새로 정한 뒤 다시"
   },
   {
    "date": "2026-12-19",
@@ -681,22 +681,12 @@
   {
    "date": "2026-12-19",
    "ch": [
-    "lumare"
-   ],
-   "title": "주방 수압 블로그",
-   "status": "review",
-   "thumb": "",
-   "note": "임시저장, 발행은 사장님"
-  },
-  {
-   "date": "2026-12-19",
-   "ch": [
     "beauty"
    ],
    "title": "상떼데이 연보라 릴스",
    "status": "review",
    "thumb": "thumbs/beauty-santte.jpg",
-   "note": "v3 텔레그램으로 보냄, 사장님이 직접 올림"
+   "note": "파일 드림, 행사는 12/27 끝남"
   },
   {
    "date": "2026-12-20",
@@ -824,6 +814,28 @@
    "note": "12/20 밀린 것"
   },
   {
+   "date": "2026-12-21",
+   "ch": [
+    "ddo-th",
+    "ddo-ig"
+   ],
+   "title": "거품 분무기 (23번)",
+   "status": "posted",
+   "thumb": "thumbs/ddo-23.jpg",
+   "note": "12/19 밀린 것"
+  },
+  {
+   "date": "2026-12-21",
+   "ch": [
+    "ddo-th",
+    "ddo-ig"
+   ],
+   "title": "식기세척기 (21번)",
+   "status": "posted",
+   "thumb": "thumbs/ddo-21.jpg",
+   "note": "12/19 밀린 것"
+  },
+  {
    "date": "2026-12-22",
    "ch": [
     "ddo-th",
@@ -857,36 +869,236 @@
   },
   {
    "date": "2026-12-23",
+   "time": "11:38",
+   "ch": [
+    "ymn-blog"
+   ],
+   "title": "매봉역 맛집 주차",
+   "status": "posted",
+   "thumb": "thumbs/ymn-17.jpg"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "12:29",
+   "ch": [
+    "lumare"
+   ],
+   "title": "블로그 글 발행",
+   "status": "posted",
+   "thumb": ""
+  },
+  {
+   "date": "2026-12-23",
+   "ch": [
+    "dds-blog"
+   ],
+   "title": "하남 영어도서관",
+   "status": "posted",
+   "thumb": ""
+  },
+  {
+   "date": "2026-12-24",
+   "time": "13:40",
+   "ch": [
+    "ddo-th",
+    "ddo-ig",
+    "ddo-yt"
+   ],
+   "title": "새 이쑤시개통 (30번)",
+   "status": "posted",
+   "thumb": "thumbs/ddo-30.jpg",
+   "note": "틱톡은 보류"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "14:40",
+   "ch": [
+    "ddo-th",
+    "ddo-ig",
+    "ddo-yt"
+   ],
+   "title": "네스호 국자 (29번)",
+   "status": "posted",
+   "thumb": "thumbs/ddo-29.jpg",
+   "note": "틱톡은 보류"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "14:50",
+   "ch": [
+    "lumare"
+   ],
+   "title": "스토어 오픈 예고 3개",
+   "status": "posted",
+   "thumb": "thumbs/lumare-open.jpg"
+  },
+  {
+   "date": "2026-12-24",
+   "time": "20:30",
    "ch": [
     "ddo-th",
     "ddo-ig"
    ],
    "title": "고양이집 발난로 (27번)",
-   "status": "review",
+   "status": "missed",
    "thumb": "thumbs/ddo-27.jpg",
-   "note": "묶음 승인 기다림"
+   "note": "예약이 사라짐"
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
+   "ch": [
+    "ymn-blog"
+   ],
+   "title": "고덕점 크리스마스",
+   "status": "making",
+   "thumb": "",
+   "note": "초안만 있음, 썸네일 전"
+  },
+  {
+   "date": "2026-12-24",
+   "ch": [
+    "ymn-blog"
+   ],
+   "title": "압구정점 크리스마스",
+   "status": "making",
+   "thumb": "",
+   "note": "초안만 있음, 썸네일 전"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "07:30",
    "ch": [
     "ddo-th",
     "ddo-ig"
    ],
    "title": "모서리 지우개 (28번)",
-   "status": "review",
+   "status": "missed",
    "thumb": "thumbs/ddo-28.jpg",
-   "note": "묶음 승인 기다림"
+   "note": "예약이 사라짐"
   },
   {
-   "date": "2026-12-23",
+   "date": "2026-12-25",
+   "time": "12:30",
    "ch": [
     "ddo-th",
     "ddo-ig"
    ],
-   "title": "네스호 국자 (29번)",
+   "title": "슬리퍼걸이 (32번)",
+   "status": "missed",
+   "thumb": "thumbs/ddo-32.jpg",
+   "note": "예약이 사라짐"
+  },
+  {
+   "date": "2026-12-25",
+   "time": "20:30",
+   "ch": [
+    "ddo-th",
+    "ddo-ig"
+   ],
+   "title": "솜사탕기계 (31번)",
+   "status": "missed",
+   "thumb": "thumbs/ddo-31.jpg",
+   "note": "예약이 사라짐"
+  },
+  {
+   "date": "2026-12-28",
+   "ch": [
+    "ymn-blog"
+   ],
+   "title": "위례점 산타·풍선아트",
    "status": "review",
-   "thumb": "thumbs/ddo-29.jpg",
-   "note": "묶음 승인 기다림"
+   "thumb": "",
+   "note": "초안 완성, 확인 대기"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "07:30",
+   "ch": [
+    "ddo-th",
+    "ddo-ig"
+   ],
+   "title": "모서리 지우개 (28번)",
+   "status": "missed",
+   "thumb": "thumbs/ddo-28.jpg",
+   "note": "예약이 실행 안 됨"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "09:07",
+   "ch": [
+    "ddo-th",
+    "ddo-ig"
+   ],
+   "title": "모서리 지우개 (28번)",
+   "status": "posted",
+   "thumb": "thumbs/ddo-28.jpg",
+   "note": "07:30 차례가 늦게 올라감"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "12:30",
+   "ch": [
+    "ddo-th",
+    "ddo-ig"
+   ],
+   "title": "슬리퍼걸이 (32번)",
+   "status": "approved",
+   "thumb": "thumbs/ddo-32.jpg"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "20:30",
+   "ch": [
+    "ddo-th",
+    "ddo-ig"
+   ],
+   "title": "솜사탕기계 (31번)",
+   "status": "approved",
+   "thumb": "thumbs/ddo-31.jpg"
+  },
+  {
+   "date": "2026-12-29",
+   "ch": [
+    "ddo-th",
+    "ddo-ig"
+   ],
+   "title": "접이식 컵 (33번)",
+   "status": "making",
+   "thumb": "thumbs/ddo-33.jpg",
+   "note": "올릴 날 미정"
+  },
+  {
+   "date": "2026-12-29",
+   "ch": [
+    "ddo-th",
+    "ddo-ig"
+   ],
+   "title": "세수 손목밴드 (34번)",
+   "status": "making",
+   "thumb": "",
+   "note": "올릴 날 미정"
+  },
+  {
+   "date": "2026-12-29",
+   "ch": [
+    "ddo-th",
+    "ddo-ig"
+   ],
+   "title": "싱크대 물막이 (35번)",
+   "status": "making",
+   "thumb": "",
+   "note": "올릴 날 미정"
+  },
+  {
+   "date": "2026-12-30",
+   "time": "07:30",
+   "ch": [
+    "ddo-th",
+    "ddo-ig"
+   ],
+   "title": "고양이집 발난로 (27번)",
+   "status": "approved",
+   "thumb": "thumbs/ddo-27.jpg"
   }
  ]
 }
