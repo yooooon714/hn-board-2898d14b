@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 (화) 09:07",
+ "updated": "2026-12-30 (수) 09:06",
  "channels": {
   "ddo-th": {
    "name": "또고수 스레드",
@@ -1001,16 +1001,6 @@
    "note": "예약이 사라짐"
   },
   {
-   "date": "2026-12-28",
-   "ch": [
-    "ymn-blog"
-   ],
-   "title": "위례점 산타·풍선아트",
-   "status": "review",
-   "thumb": "",
-   "note": "초안 완성, 확인 대기"
-  },
-  {
    "date": "2026-12-29",
    "time": "07:30",
    "ch": [
@@ -1041,64 +1031,121 @@
     "ddo-th",
     "ddo-ig"
    ],
-   "title": "슬리퍼걸이 (32번)",
-   "status": "approved",
-   "thumb": "thumbs/ddo-32.jpg"
+   "title": "고양이집 발난로 (27번)",
+   "status": "posted",
+   "thumb": "thumbs/ddo-27.jpg",
+   "note": "인스타는 13:47"
   },
   {
    "date": "2026-12-29",
-   "time": "20:30",
+   "ch": [
+    "ymn-blog"
+   ],
+   "title": "위례점 산타·풍선아트",
+   "status": "posted",
+   "thumb": "thumbs/ymn-18.jpg",
+   "time": "14:24"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "20:50",
+   "ch": [
+    "ddo-th"
+   ],
+   "title": "슬리퍼걸이 (32번)",
+   "status": "posted",
+   "thumb": "thumbs/ddo-32.jpg",
+   "note": "사진글, 17:00 차례가 늦음"
+  },
+  {
+   "date": "2026-12-29",
+   "time": "20:50",
    "ch": [
     "ddo-th",
     "ddo-ig"
    ],
    "title": "솜사탕기계 (31번)",
-   "status": "approved",
-   "thumb": "thumbs/ddo-31.jpg"
+   "status": "posted",
+   "thumb": "thumbs/ddo-31.jpg",
+   "note": "20:30 차례가 늦음"
   },
   {
    "date": "2026-12-29",
+   "time": "20:50",
    "ch": [
-    "ddo-th",
-    "ddo-ig"
+    "ddo-yt"
    ],
-   "title": "접이식 컵 (33번)",
-   "status": "making",
-   "thumb": "thumbs/ddo-33.jpg",
-   "note": "올릴 날 미정"
-  },
-  {
-   "date": "2026-12-29",
-   "ch": [
-    "ddo-th",
-    "ddo-ig"
-   ],
-   "title": "세수 손목밴드 (34번)",
-   "status": "making",
+   "title": "틱톡 29·30번, 유튜브 28번",
+   "status": "posted",
    "thumb": "",
-   "note": "올릴 날 미정"
+   "note": "밀린 것, 틱톡은 검토 중이었음"
   },
   {
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "ch": [
     "ddo-th",
     "ddo-ig"
    ],
    "title": "싱크대 물막이 (35번)",
+   "status": "missed",
+   "thumb": "thumbs/ddo-35.jpg",
+   "note": "예약이 안 돎, 지금 올리는 중",
+   "time": "07:30"
+  },
+  {
+   "date": "2026-12-30",
+   "ch": [
+    "ddo-th",
+    "ddo-ig"
+   ],
+   "title": "접이식 컵 (33번)",
+   "status": "approved",
+   "thumb": "thumbs/ddo-33.jpg",
+   "time": "12:30"
+  },
+  {
+   "date": "2026-12-30",
+   "ch": [
+    "ddo-th",
+    "ddo-ig"
+   ],
+   "title": "세수 손목밴드 (34번)",
+   "status": "approved",
+   "thumb": "thumbs/ddo-34.jpg",
+   "time": "20:30"
+  },
+  {
+   "date": "2026-12-30",
+   "ch": [
+    "ddo-th",
+    "ddo-ig"
+   ],
+   "title": "4단 계란 보관함 (36번)",
+   "status": "making",
+   "thumb": "thumbs/ddo-36.jpg",
+   "note": "올릴 날 미정"
+  },
+  {
+   "date": "2026-12-30",
+   "ch": [
+    "ddo-th",
+    "ddo-ig"
+   ],
+   "title": "오리 눈집게 (37번)",
    "status": "making",
    "thumb": "",
    "note": "올릴 날 미정"
   },
   {
    "date": "2026-12-30",
-   "time": "07:30",
    "ch": [
     "ddo-th",
     "ddo-ig"
    ],
-   "title": "고양이집 발난로 (27번)",
-   "status": "approved",
-   "thumb": "thumbs/ddo-27.jpg"
+   "title": "침대 시트 고정기 (38번)",
+   "status": "making",
+   "thumb": "",
+   "note": "올릴 날 미정"
   }
  ]
 }
