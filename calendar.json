@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 (목) 09:05",
+ "updated": "2027-01-01 (금) 09:05",
  "channels": {
   "ddo-th": {
    "name": "또고수 스레드",
@@ -1117,14 +1117,14 @@
    "time": "20:30"
   },
   {
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "ch": [
     "lumare"
    ],
    "title": "주방 물줄기 약할 때 볼 곳 3군데",
    "status": "review",
    "thumb": "thumbs/lumare-kitchen.jpg",
-   "note": "v11, 텔레그램 ⑦로 보냄"
+   "note": "v12, 텔레그램 ⑧로 보냄"
   },
   {
    "date": "2026-12-30",
@@ -1165,7 +1165,7 @@
     "ddo-yt"
    ],
    "title": "침대 시트 고정기 (38번)",
-   "status": "approved",
+   "status": "posted",
    "thumb": "thumbs/ddo-38.jpg",
    "time": "12:30"
   },
@@ -1177,42 +1177,81 @@
     "ddo-yt"
    ],
    "title": "오리 눈집게 (37번)",
-   "status": "approved",
+   "status": "posted",
    "thumb": "thumbs/ddo-37.jpg",
    "time": "20:30"
   },
   {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
+   "time": "07:30",
    "ch": [
     "ddo-th",
-    "ddo-ig"
-   ],
-   "title": "성에 제거기 (40번)",
-   "status": "making",
-   "thumb": "thumbs/ddo-40.jpg",
-   "note": "올릴 날 미정"
-  },
-  {
-   "date": "2026-12-31",
-   "ch": [
-    "ddo-th",
-    "ddo-ig"
+    "ddo-ig",
+    "ddo-yt"
    ],
    "title": "오렌지 까개 (39번)",
-   "status": "making",
-   "thumb": "",
-   "note": "올릴 날 미정"
+   "status": "posted",
+   "thumb": "thumbs/ddo-39.jpg"
   },
   {
-   "date": "2026-12-31",
+   "date": "2027-01-01",
+   "time": "12:30",
    "ch": [
     "ddo-th",
-    "ddo-ig"
+    "ddo-ig",
+    "ddo-yt"
    ],
    "title": "싱크대 거름망 (41번)",
+   "status": "approved",
+   "thumb": "thumbs/ddo-41.jpg"
+  },
+  {
+   "date": "2027-01-01",
+   "time": "20:30",
+   "ch": [
+    "ddo-th",
+    "ddo-ig",
+    "ddo-yt"
+   ],
+   "title": "아이젠 (42번)",
+   "status": "approved",
+   "thumb": "thumbs/ddo-42.jpg"
+  },
+  {
+   "date": "2027-01-02",
+   "ch": [
+    "ddo-th",
+    "ddo-ig",
+    "ddo-yt"
+   ],
+   "title": "세탁기 그물 (43번)",
    "status": "making",
    "thumb": "",
-   "note": "올릴 날 미정"
+   "note": "올릴 시각 미정"
+  },
+  {
+   "date": "2027-01-02",
+   "ch": [
+    "ddo-th",
+    "ddo-ig",
+    "ddo-yt"
+   ],
+   "title": "닭발 양말 (44번)",
+   "status": "making",
+   "thumb": "",
+   "note": "올릴 시각 미정"
+  },
+  {
+   "date": "2027-01-02",
+   "ch": [
+    "ddo-th",
+    "ddo-ig",
+    "ddo-yt"
+   ],
+   "title": "방수 휴대폰 케이스 (45번)",
+   "status": "making",
+   "thumb": "",
+   "note": "쿠팡 상품 확인 전"
   }
  ]
 }
