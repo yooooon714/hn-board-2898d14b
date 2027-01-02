@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 (금) 09:05",
+ "updated": "2027-01-02 (토) 09:04",
  "channels": {
   "ddo-th": {
    "name": "또고수 스레드",
@@ -1202,7 +1202,7 @@
     "ddo-yt"
    ],
    "title": "싱크대 거름망 (41번)",
-   "status": "approved",
+   "status": "posted",
    "thumb": "thumbs/ddo-41.jpg"
   },
   {
@@ -1214,7 +1214,7 @@
     "ddo-yt"
    ],
    "title": "아이젠 (42번)",
-   "status": "approved",
+   "status": "posted",
    "thumb": "thumbs/ddo-42.jpg"
   },
   {
@@ -1225,9 +1225,9 @@
     "ddo-yt"
    ],
    "title": "세탁기 그물 (43번)",
-   "status": "making",
-   "thumb": "",
-   "note": "올릴 시각 미정"
+   "status": "posted",
+   "thumb": "thumbs/ddo-43.jpg",
+   "time": "07:30"
   },
   {
    "date": "2027-01-02",
@@ -1237,9 +1237,9 @@
     "ddo-yt"
    ],
    "title": "닭발 양말 (44번)",
-   "status": "making",
-   "thumb": "",
-   "note": "올릴 시각 미정"
+   "status": "approved",
+   "thumb": "thumbs/ddo-44.jpg",
+   "time": "12:30"
   },
   {
    "date": "2027-01-02",
@@ -1248,10 +1248,22 @@
     "ddo-ig",
     "ddo-yt"
    ],
-   "title": "방수 휴대폰 케이스 (45번)",
+   "title": "욕실 휴대폰 거치대 (45번)",
+   "status": "approved",
+   "thumb": "thumbs/ddo-45.jpg",
+   "time": "20:30"
+  },
+  {
+   "date": "2027-01-03",
+   "ch": [
+    "ddo-th",
+    "ddo-ig",
+    "ddo-yt"
+   ],
+   "title": "밥솥 김 엘보 (47번)",
    "status": "making",
-   "thumb": "",
-   "note": "쿠팡 상품 확인 전"
+   "thumb": "thumbs/ddo-47.jpg",
+   "note": "올릴 시각 미정"
   }
  ]
 }
